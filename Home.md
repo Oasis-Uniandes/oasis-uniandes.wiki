@@ -1,1 +1,1 @@
-[Estructura Inicial](#estructura-inicial)
+[Estructura Inicial](Estructura-inicial)
