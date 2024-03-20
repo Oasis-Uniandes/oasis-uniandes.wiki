@@ -2,9 +2,9 @@
 https://drive.google.com/drive/folders/1m0yALvcsRn-a9GGcfh1rZdxb-kL5lmdv?usp=drive_link
 
 ### Referencias
-https://imagine-uniandes.github.io/Colivri_Web/#/proyectos
-https://wseeds.co/es/
-https://research.facebook.com/publications/a-method-for-animating-childrens-drawings-of-the-human-figure/
+- https://imagine-uniandes.github.io/Colivri_Web/#/proyectos
+- https://wseeds.co/es/
+- https://research.facebook.com/publications/a-method-for-animating-childrens-drawings-of-the-human-figure/
 ...
 
 ## ¿Qué es Oasis?
