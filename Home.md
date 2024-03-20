@@ -1,1 +1,1 @@
-Welcome to the web wiki!
+[Estructura Inicial](#estructura-inicial)
