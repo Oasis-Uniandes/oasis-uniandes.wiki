@@ -8,7 +8,8 @@
 - Líderes
 - Equipo
 - Desarrolladores
-- Aprendices (?)
+- Aprendices
+(Fotos de los talleres)
 - Asesores
 ## Proyectos
 - AR Merch
