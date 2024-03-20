@@ -11,9 +11,17 @@
 - Aprendices (?)
 - Asesores
 ## Proyectos
+- AR Merch
+- AR Solar Energy
+- VR Fire
 ## Recursos / tutoriales
+- Introducción a Unity
+- Físicas Unity
 ## Cronograma
+Horario encuentros semanales, próximos eventos para miembros, etc.
 ## Historia (?)
+- 2023 Creación
+- 2024 3 líneas de trabajo
 ## Contacto
 - Correo oasis@uniandes.edu.co
 - Instagram
